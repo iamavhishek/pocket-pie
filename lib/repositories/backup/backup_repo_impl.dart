@@ -74,7 +74,7 @@ class BackupRepoImpl implements BackupRepo {
 
   @override
   Future<void> share(String path) =>
-      _files.share(path, subject: 'Expense Manager backup');
+      _files.share(path, subject: 'Pocket Pie backup');
 
   @override
   Future<BackupFile?> pickFile() async {

@@ -48,7 +48,7 @@ class AppSegmented<T> extends StatelessWidget {
         index: index,
         count: segments.length,
         color: c.bgSurface,
-        shadow: c.shadowMd,
+        shadow: c.shadowSm,
         gap: AppSpace.half,
         child: Row(
           spacing: AppSpace.half,
@@ -191,6 +191,7 @@ class PillChip extends StatelessWidget {
             clipBehavior: Clip.antiAlias,
             child: InkWell(
               onTap: onTap,
+              highlightColor: c.pressOn(fg),
               child: SizedBox(
                 height: AppSize.pill,
                 child: Padding(

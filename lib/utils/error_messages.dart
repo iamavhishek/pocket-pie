@@ -27,6 +27,6 @@ String errorMessage(
   InvalidCategoryException() => 'Pick a category.',
   NotFoundException() => 'It no longer exists.',
   InvalidBackupException() =>
-    "That file isn't an Expense Manager backup. Pick another one.",
+    "That file isn't a Pocket Pie backup. Pick another one.",
   null => 'Something went wrong. Try again.',
 };

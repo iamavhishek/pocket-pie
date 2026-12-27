@@ -32,9 +32,10 @@ abstract final class AppTheme {
       fontFamily: AppText.family,
       scaffoldBackgroundColor: c.bgPage,
       canvasColor: c.bgPage,
-      splashFactory: InkSparkle.splashFactory,
-      highlightColor: c.textPrimary.withValues(alpha: 0.04),
-      splashColor: c.textPrimary.withValues(alpha: 0.06),
+      // Presses tint the whole control evenly; no ripple.
+      splashFactory: NoSplash.splashFactory,
+      splashColor: Colors.transparent,
+      highlightColor: c.pressOn(c.textPrimary),
       hoverColor: c.textPrimary.withValues(alpha: 0.03),
       colorScheme: ColorScheme(
         brightness: brightness,

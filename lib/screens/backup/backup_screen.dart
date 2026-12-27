@@ -161,7 +161,7 @@ class _BackupView extends StatelessWidget {
                           AppBanner(
                             title: 'Restore failed',
                             message:
-                                '“$failed” isn\'t an Expense Manager backup. '
+                                '“$failed” isn\'t a Pocket Pie backup. '
                                 'Nothing was changed.',
                           ),
                           const SizedBox(height: AppSpace.s2),

@@ -62,5 +62,5 @@ class AppLockRepoImpl implements AppLockRepo {
 
   @override
   Future<bool> authenticateBiometric() =>
-      _biometrics.authenticate('Unlock Expense Manager');
+      _biometrics.authenticate('Unlock Pocket Pie');
 }

@@ -106,6 +106,7 @@ class AppButton extends StatelessWidget {
           clipBehavior: Clip.antiAlias,
           child: InkWell(
             onTap: enabled ? onPressed : null,
+            highlightColor: c.pressOn(ink),
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: AppSpace.s3),
               child: Center(widthFactor: 1, child: content),

@@ -7,7 +7,8 @@ const List<Currency> currencies = <Currency>[
   (code: 'EUR', symbol: '€', name: 'Euro'),
   (code: 'GBP', symbol: '£', name: 'British Pound'),
   (code: 'INR', symbol: '₹', name: 'Indian Rupee'),
-  (code: 'NPR', symbol: 'रू', name: 'Nepalese Rupee'),
+  // The space keeps the top bar of रू from joining the first digit.
+  (code: 'NPR', symbol: 'रू\u00A0', name: 'Nepalese Rupee'),
   (code: 'JPY', symbol: '¥', name: 'Japanese Yen'),
   (code: 'AUD', symbol: r'A$', name: 'Australian Dollar'),
   (code: 'CAD', symbol: r'C$', name: 'Canadian Dollar'),

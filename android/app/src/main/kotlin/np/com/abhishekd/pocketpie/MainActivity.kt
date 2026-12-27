@@ -1,4 +1,4 @@
-package com.example.expense_manager_final
+package np.com.abhishekd.pocketpie
 
 import io.flutter.embedding.android.FlutterFragmentActivity
 

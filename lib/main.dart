@@ -39,7 +39,7 @@ class _MyAppState extends State<MyApp> {
       selector: (SettingsState s) => s.theme,
       builder: (BuildContext context, ThemePreference theme) =>
           MaterialApp.router(
-            title: 'Expense Manager',
+            title: 'Pocket Pie',
             debugShowCheckedModeBanner: false,
             theme: AppTheme.light,
             darkTheme: AppTheme.dark,

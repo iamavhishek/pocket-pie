@@ -56,6 +56,8 @@ class AmountDisplay extends StatelessWidget {
         borderRadius: BorderRadius.circular(AppRadius.lg),
         // The text field inside would keep the focus tint on while typing.
         focusColor: Colors.transparent,
+        // The caret answers the tap; a tint here is a big gray block.
+        highlightColor: Colors.transparent,
         child: Padding(
           padding: EdgeInsets.symmetric(
             vertical: editing ? AppSpace.s2 : AppSpace.s1,

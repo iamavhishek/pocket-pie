@@ -32,6 +32,6 @@ class ExportRepoImpl implements ExportRepo {
       '${dir.path}/expenses-${t.year}-${_two(t.month)}-${_two(t.day)}.csv',
     );
     await file.writeAsString(csv);
-    return _files.share(file.path, subject: 'Expense Manager export');
+    return _files.share(file.path, subject: 'Pocket Pie export');
   }
 }

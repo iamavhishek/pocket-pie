@@ -59,7 +59,7 @@ class _SettingsView extends StatelessWidget {
     if (s.action == SettingsMutationAction.reminderDenied) {
       showAppSnackBar(
         context,
-        'Allow notifications for Expense Manager in your phone settings '
+        'Allow notifications for Pocket Pie in your phone settings '
         'to get reminders.',
         error: true,
       );
@@ -264,7 +264,7 @@ class _SettingsView extends StatelessWidget {
                       ),
                       const SizedBox(height: AppSpace.s2),
                       Text(
-                        'Expense Manager v1.0.0',
+                        'Pocket Pie v1.0.0',
                         textAlign: TextAlign.center,
                         style: context.text.caption.copyWith(
                           color: c.textSecondary,

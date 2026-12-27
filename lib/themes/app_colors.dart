@@ -72,6 +72,8 @@ class AppColors extends ThemeExtension<AppColors> {
   final Color heroBase;
   final Color heroGlowTop;
   final Color heroGlowBottom;
+
+  /// Empty in dark, where lighter surfaces show depth instead.
   final List<BoxShadow> shadowSm;
   final List<BoxShadow> shadowMd;
   final List<BoxShadow> shadowLg;
@@ -80,6 +82,12 @@ class AppColors extends ThemeExtension<AppColors> {
   /// dark.
   Color get inverse => textPrimary;
   Color get onInverse => bgSurface;
+
+  /// Press tint for a control whose text and icons are [foreground]. Pass
+  /// the control's own foreground on filled controls, or the tint is lost.
+  Color pressOn(Color foreground) => foreground.withValues(
+    alpha: foreground.computeLuminance() > 0.5 ? 0.1 : 0.07,
+  );
 
   /// Category palette by DB `color` index: 0 indigo, 1 purple, 2 amber,
   /// 3 teal, 4 pink, 5 gray.
@@ -140,9 +148,10 @@ class AppColors extends ThemeExtension<AppColors> {
     ],
     shadowLg: <BoxShadow>[
       BoxShadow(
-        color: Color(0x24101018),
-        offset: Offset(0, 16),
-        blurRadius: 32,
+        color: Color(0x1F101018),
+        offset: Offset(0, 8),
+        blurRadius: 20,
+        spreadRadius: -6,
       ),
     ],
   );
@@ -176,19 +185,9 @@ class AppColors extends ThemeExtension<AppColors> {
     heroBase: Color(0xFF1C1C21),
     heroGlowTop: Color(0x73818CF8),
     heroGlowBottom: Color(0x33F472B6),
-    shadowSm: <BoxShadow>[
-      BoxShadow(color: Color(0x66000000), offset: Offset(0, 1), blurRadius: 2),
-    ],
-    shadowMd: <BoxShadow>[
-      BoxShadow(color: Color(0x80000000), offset: Offset(0, 4), blurRadius: 16),
-    ],
-    shadowLg: <BoxShadow>[
-      BoxShadow(
-        color: Color(0x99000000),
-        offset: Offset(0, 16),
-        blurRadius: 32,
-      ),
-    ],
+    shadowSm: <BoxShadow>[],
+    shadowMd: <BoxShadow>[],
+    shadowLg: <BoxShadow>[],
   );
 
   @override

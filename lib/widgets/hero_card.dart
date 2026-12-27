@@ -157,7 +157,7 @@ class HeroAmount extends StatelessWidget {
     required this.label,
     required this.amount,
     required this.symbol,
-    this.gap = 0,
+    this.gap = AppSpace.s1,
     this.trailing,
   });
 
@@ -297,8 +297,7 @@ class _HeroAction extends StatelessWidget {
         clipBehavior: Clip.antiAlias,
         child: InkWell(
           onTap: item.onTap,
-          splashColor: Colors.white.withValues(alpha: 0.12),
-          highlightColor: Colors.white.withValues(alpha: 0.08),
+          highlightColor: context.colors.pressOn(Colors.white),
           child: SizedBox(
             height: AppSize.heroAction,
             child: Column(

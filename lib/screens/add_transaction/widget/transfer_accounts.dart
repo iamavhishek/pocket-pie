@@ -97,6 +97,7 @@ class TransferAccounts extends StatelessWidget {
                   clipBehavior: Clip.antiAlias,
                   child: InkWell(
                     onTap: onSwap,
+                    highlightColor: c.pressOn(c.onInverse),
                     child: SizedBox.square(
                       dimension: AppSize.pill,
                       child: Center(
